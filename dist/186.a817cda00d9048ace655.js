@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebpack_course=self.webpackChunkwebpack_course||[]).push([[186],{186:(e,c,t)=>{t.r(c),t.d(c,{default:()=>u});const u=function(){return React.createElement("div",null,React.createElement("h1",null,"About"))}}}]);
